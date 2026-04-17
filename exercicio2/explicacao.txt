@@ -1,0 +1,2 @@
+Neste exercício foi criada a estrutura de diretórios /etc/ssl/certificates utilizando o comando mkdir com a opção -p, que permite criar diretórios recursivamente. O diretório /etc é utilizado para armazenar arquivos de configuração do sistema, e a pasta ssl/certificates é destinada ao armazenamento de certificados digitais. Foi necessário utilizar o sudo, pois trata-se de uma área protegida do sistema que requer privilégios administrativos.
+
