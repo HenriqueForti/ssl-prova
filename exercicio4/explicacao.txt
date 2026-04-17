@@ -1,0 +1,2 @@
+Neste exercício foi gerado um CSR (Certificate Signing Request) utilizando a chave privada criada anteriormente. O CSR contém informações da entidade, como país, estado, organização e nome comum, além da chave pública. Ele é utilizado para solicitar a emissão de um certificado digital por uma autoridade certificadora. Neste caso, o CSR será utilizado para gerar um certificado autoassinado nos próximos passos.
+
