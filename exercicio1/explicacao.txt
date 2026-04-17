@@ -1,0 +1,2 @@
+
+O OpenSSL é uma ferramenta utilizada para implementar criptografia e segurança em sistemas computacionais. Ele permite a geração de chaves criptográficas, certificados digitais e comunicação segura utilizando protocolos como SSL e TLS. Neste exercício, foi realizada a instalação do OpenSSL e a verificação da sua versão, confirmando que a ferramenta está corretamente instalada no sistema.
