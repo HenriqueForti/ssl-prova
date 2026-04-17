@@ -1,0 +1,2 @@
+Neste exercício foi gerado um certificado digital autoassinado utilizando o CSR e a chave privada previamente criados. O certificado foi criado com validade de 365 dias e não foi emitido por uma autoridade certificadora confiável, sendo utilizado apenas para testes locais. Certificados digitais são utilizados para garantir comunicação segura por meio de protocolos como HTTPS.
+
