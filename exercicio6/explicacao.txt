@@ -1,0 +1,2 @@
+Neste exercício foi utilizado o comando SCP (Secure Copy) para transferir o certificado digital de forma segura. O SCP utiliza o protocolo SSH, garantindo a criptografia durante a transferência dos dados.
+
