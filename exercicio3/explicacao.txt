@@ -1,0 +1,2 @@
+Neste exercício foi gerada uma chave privada utilizando OpenSSL. A chave privada é essencial na criptografia assimétrica, sendo usada para garantir segurança na comunicação.
+
